@@ -1,0 +1,11 @@
+stage,count,unit
+screened_companies,1871,companies
+scope_included_companies,271,companies
+core_financing_rounds,639,rounds
+companies_with_core_rounds,214,companies
+institutional_financing_eligible,127,companies
+outside_clinical_scope,1,companies
+unresolved_product,2,companies
+mapped_eligible,124,companies
+no_baseline_publication,112,companies
+prior_baseline_publication,12,companies
